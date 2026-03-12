@@ -1,0 +1,43 @@
+@import 'variables';
+@import 'mixins';
+
+// Сброс стилей
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: $color-dark;
+  line-height: 1.5;
+}
+
+// @each — генерация кнопок по карте
+@each $name, $bg in $btn-types {
+  .btn--#{$name} {
+    @include btn;
+    background: $bg;
+
+    &:hover {
+      background: darken($bg, 10%);
+    }
+  }
+}
+
+// @for — генерация gap-утилит
+@for $i from 1 through 5 {
+  .gap-#{$i} {
+    gap: $i * 10px;
+  }
+}
+
+// Секции
+@import 'sections/header';
+@import 'sections/mainscreen';
+@import 'sections/services';
+@import 'sections/pricing';
+@import 'sections/advantages';
+@import 'sections/form';
+@import 'sections/footer';

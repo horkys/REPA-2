@@ -1,0 +1,21 @@
+// Цвета
+$color-main: #4a90d9;
+$color-dark: #333333;
+$color-light: #f5f5f5;
+$color-gray: #777777;
+$color-white: #ffffff;
+
+// Размеры
+$gap: 20px;
+$radius: 6px;
+$container: 1100px;
+
+// Брейкпоинты
+$bp-tablet: 768px;
+$bp-desktop: 1024px;
+
+// Карта кнопок для @each
+$btn-types: (
+  "primary": $color-main,
+  "dark": $color-dark
+);

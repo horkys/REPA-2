@@ -1,0 +1,21 @@
+@mixin container {
+  max-width: $container;
+  margin: 0 auto;
+  padding: 0 $gap;
+}
+
+@mixin btn {
+  display: inline-block;
+  padding: 10px 24px;
+  background: $color-main;
+  color: $color-white;
+  border: none;
+  border-radius: $radius;
+  font-size: 15px;
+  cursor: pointer;
+  text-decoration: none;
+
+  &:hover {
+    background: darken($color-main, 10%);
+  }
+}

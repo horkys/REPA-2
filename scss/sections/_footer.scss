@@ -1,0 +1,57 @@
+.footer {
+  background: $color-dark;
+  color: $color-white;
+  padding: 30px 0 16px;
+
+  &__inner {
+    @include container;
+  }
+
+  &__grid {
+    display: flex;
+    flex-direction: column;
+    gap: $gap;
+    margin-bottom: 20px;
+
+    @media (min-width: $bp-tablet) {
+      flex-direction: row;
+      justify-content: space-between;
+    }
+  }
+
+  &__col {
+    flex: 1;
+  }
+
+  &__heading {
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 8px;
+  }
+
+  &__text {
+    font-size: 13px;
+    color: #aaa;
+    line-height: 1.6;
+  }
+
+  &__link {
+    display: block;
+    color: #aaa;
+    text-decoration: none;
+    font-size: 13px;
+    padding: 2px 0;
+
+    &:hover {
+      color: $color-white;
+    }
+  }
+
+  &__bottom {
+    border-top: 1px solid #555;
+    padding-top: 12px;
+    text-align: center;
+    font-size: 12px;
+    color: #aaa;
+  }
+}

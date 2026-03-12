@@ -1,0 +1,44 @@
+.advantages {
+  padding: 50px 0;
+
+  &__inner {
+    @include container;
+  }
+
+  &__title {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 30px;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: $gap;
+
+    @media (min-width: $bp-desktop) {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+
+  &__item {
+    text-align: center;
+    padding: 16px;
+  }
+
+  &__icon {
+    font-size: 30px;
+    margin-bottom: 8px;
+  }
+
+  &__label {
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 4px;
+  }
+
+  &__text {
+    font-size: 13px;
+    color: $color-gray;
+  }
+}

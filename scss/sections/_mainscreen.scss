@@ -1,0 +1,38 @@
+.mainscreen {
+  background: $color-main;
+  color: $color-white;
+  padding: 60px 0;
+  text-align: center;
+
+  @media (min-width: $bp-tablet) {
+    padding: 90px 0;
+  }
+
+  &__inner {
+    @include container;
+  }
+
+  &__title {
+    font-size: 28px;
+    margin-bottom: 12px;
+
+    @media (min-width: $bp-tablet) {
+      font-size: 38px;
+    }
+  }
+
+  &__text {
+    font-size: 16px;
+    margin-bottom: 24px;
+  }
+
+  &__btn {
+    @include btn;
+    background: $color-white;
+    color: $color-main;
+
+    &:hover {
+      background: $color-light;
+    }
+  }
+}
